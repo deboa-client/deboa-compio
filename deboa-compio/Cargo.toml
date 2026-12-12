@@ -81,7 +81,7 @@ deboa.workspace = true
 deboa-h3 = { version = "0.1.3-beta.1", optional = true }
 futures = { version = "0.3.31", optional = true, default-features = false }
 futures-util = { version = "0.3.31", default-features = false }
-h3 = { version = "0.0.8", optional = true }
+h3 = { version = "0.0.9", optional = true }
 hashbrown.workspace = true
 http.workspace = true
 http-body = "1"
